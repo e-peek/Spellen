@@ -1,0 +1,116 @@
+.bodyBattleShip{
+    min-height: 100vh;
+    width: 100vw;
+    background-color: rgb(4, 76, 88);
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+button {
+    outline: none;
+}
+
+button:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+button:hover{
+    outline: none;
+    border-color: transparent;
+}
+
+.board {
+    background-color: transparent;
+    color: white;
+}
+
+.disabled-board {
+    opacity: 0.5;
+    pointer-events: none;
+    filter: grayscale(50%);
+}
+
+.GamePage{
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    color: white;
+    margin-top: 20px !important;
+}
+
+.cell{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(163, 227, 239, 0.56);
+    border: 2px solid rgb(0, 89, 130);
+    border-radius: 0px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    vertical-align: top;
+    padding: 0;
+}
+
+.noShip{
+    background-color: rgb(6, 114, 134);
+}
+
+.Carrier{
+    background-color: rgba(255,0,0,0.8);
+}
+
+.Battleship{
+    background-color: rgba(238, 130, 238, 0.8);
+}
+
+.Destroyer{
+    background-color: rgba(106, 90, 205, 0.8);
+}
+
+.Submarine{
+    background-color: rgba(60, 179, 113, 0.8);
+}
+
+.PatrolBoat{
+    background-color: rgba(255, 165, 0, 0.8);
+}
+
+.Bomb-Hit {
+    width: 80%;
+    height: 80%;
+    background-image: url('/explosion.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    animation: Explosion 1s forwards; 
+}
+
+@keyframes Explosion {
+    0% {transform: scale(0);}
+    50% {transform: scale(1.8);}
+    100% {transform: scale(1.2);}
+}
+
+.backButton{
+    background-color: rgb(4, 76, 88);
+    margin-bottom: 5px;
+    color: white;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+
+}
+
+.backButton:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white; 
+    cursor: pointer; 
+    border-color: transparent;
+}

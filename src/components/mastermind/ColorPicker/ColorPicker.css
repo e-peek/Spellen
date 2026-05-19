@@ -1,0 +1,12 @@
+.ColorPicker {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.NewGame{
+    justify-content: center;
+    margin-top: 20px;
+    border: 2px solid black;
+}

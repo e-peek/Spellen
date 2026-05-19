@@ -1,0 +1,29 @@
+.GamePage-controls {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    margin-left: 20px;
+}
+
+.GamePage{
+    display: flex;
+    flex-direction: column;
+    height:max-content;
+    margin-top: 25vh;
+}
+
+.flex-h {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.align-flex-end {
+  align-items: flex-end;
+}
+
+.message{
+  font-size: 20px;
+  color: black;
+  font-weight: lighter;
+}

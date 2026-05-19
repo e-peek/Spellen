@@ -1,0 +1,17 @@
+.GuessScore {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 24px;
+    padding: 5px;
+}
+
+.scoreContainer {
+    width: 60px;
+    min-width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
